@@ -1,0 +1,6 @@
+{
+  "name": "Controle de Qualidade",
+  "description": "Aplicativo de alta performance para registro de inspeções, controle de acessos por senha, indicadores de KPI e gráficos dashboards estruturado para Supabase e Vercel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
